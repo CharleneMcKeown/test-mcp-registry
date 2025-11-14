@@ -1,0 +1,13 @@
+# GitHub Pages configuration for MCP Registry
+title: Test MCP Registry
+description: A test implementation of the v0.1 MCP Registry specification
+author: Charlene McKeown
+
+# Ensure JSON files are served with correct MIME type
+include:
+  - v0.1
+
+# Exclude unnecessary files from the site
+exclude:
+  - README.md
+  - .gitignore
